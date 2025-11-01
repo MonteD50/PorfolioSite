@@ -1,0 +1,1136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monte Davityan | Portfolio</title>
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          keyframes: {
+            'fade-in': {
+              'from': { opacity: '0', transform: 'translateY(10px)' },
+              'to': { opacity: '1', transform: 'translateY(0)' },
+            }
+          },
+          animation: {
+            'fade-in': 'fade-in 1s ease-out forwards',
+          }
+        }
+      }
+    }
+  </script>
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+  <script src="script.js" defer></script>
+  
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 text-white">
+
+  <nav class="fixed top-0 w-full bg-slate-900/80 backdrop-blur-md z-50 border-b border-slate-700/50">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+      <div class="text-xl font-bold bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent">
+        MD
+      </div>
+      <div class="flex gap-6">
+        <button onclick="scrollToSection('about')" class="text-sm transition-colors hover:text-blue-400 text-slate-300">
+          About
+        </button>
+        <button onclick="scrollToSection('experience')" class="text-sm transition-colors hover:text-blue-400 text-slate-300">
+          Experience
+        </button>
+        <button onclick="scrollToSection('education')" class="text-sm transition-colors hover:text-blue-400 text-slate-300">
+          Education
+        </button>
+        <button onclick="scrollToSection('projects')" class="text-sm transition-colors hover:text-blue-400 text-slate-300">
+          Projects
+        </button>
+        <button onclick="scrollToSection('skills')" class="text-sm transition-colors hover:text-blue-400 text-slate-300">
+          Skills
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <section id="hero" class="min-h-screen flex items-center justify-center relative overflow-hidden px-4">
+    <div class="absolute inset-0 bg-gradient-to-br from-blue-500/10 via-purple-500/10 to-pink-500/10 animate-pulse" 
+         style="animation-duration: 8s;"></div>
+    <div class="text-center z-10 space-y-8">
+      <div class="inline-block">
+        <h1 class="text-6xl md:text-8xl font-bold mb-2 bg-gradient-to-r from-blue-400 via-purple-400 to-pink-400 bg-clip-text text-transparent animate-fade-in">
+          Monte Davityan
+        </h1>
+        <div class="h-1 bg-gradient-to-r from-blue-400 via-purple-400 to-pink-400 rounded-full"></div>
+      </div>
+      <p class="text-2xl md:text-3xl text-slate-300 font-light">
+        PhD Candidate in Statistics | Data Scientist | ML Engineer
+      </p>
+      <p class="text-lg text-slate-400 max-w-2xl mx-auto">
+        Transforming complex data into actionable insights through advanced statistical methods and machine learning
+      </p>
+      
+      <div class="flex flex-wrap justify-center gap-6 mt-12 max-w-4xl mx-auto">
+        <div class="bg-gradient-to-br from-blue-500/20 to-blue-600/20 backdrop-blur-md rounded-2xl p-6 border border-blue-500/30 shadow-xl shadow-blue-500/10 min-w-[200px] transform hover:scale-105 transition-all">
+          <div class="text-5xl font-bold bg-gradient-to-r from-blue-300 to-blue-500 bg-clip-text text-transparent mb-2">
+            3.89
+          </div>
+          <div class="text-slate-300 font-medium">Graduate GPA</div>
+        </div>
+        <div class="bg-gradient-to-br from-purple-500/20 to-purple-600/20 backdrop-blur-md rounded-2xl p-6 border border-purple-500/30 shadow-xl shadow-purple-500/10 min-w-[200px] transform hover:scale-105 transition-all">
+          <div class="text-5xl font-bold bg-gradient-to-r from-purple-300 to-purple-500 bg-clip-text text-transparent mb-2">
+            6M+
+          </div>
+          <div class="text-slate-300 font-medium">Project Views</div>
+        </div>
+        <div class="bg-gradient-to-br from-pink-500/20 to-pink-600/20 backdrop-blur-md rounded-2xl p-6 border border-pink-500/30 shadow-xl shadow-pink-500/10 min-w-[200px] transform hover:scale-105 transition-all">
+          <div class="text-5xl font-bold bg-gradient-to-r from-pink-300 to-pink-500 bg-clip-text text-transparent mb-2">
+            5K+
+          </div>
+          <div class="text-slate-300 font-medium">App Installs</div>
+        </div>
+      </div>
+
+      <div class="flex gap-4 justify-center mt-8">
+        <a href="mailto:montedavityan@ucsb.edu" 
+           class="flex items-center gap-2 px-6 py-3 bg-blue-600 hover:bg-blue-700 rounded-lg transition-all transform hover:scale-105">
+          <i data-lucide="mail" data-size="20"></i>
+          Contact
+        </a>
+        <a href="https://linkedin.com/in/monte-davityan" 
+           target="_blank"
+           rel="noopener noreferrer"
+           class="flex items-center gap-2 px-6 py-3 bg-slate-700 hover:bg-slate-600 rounded-lg transition-all transform hover:scale-105">
+          <i data-lucide="linkedin" data-size="20"></i>
+          LinkedIn
+        </a>
+      </div>
+    </div>
+    <button 
+      onclick="scrollToSection('about')"
+      class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce"
+    >
+      <i data-lucide="chevron-down" data-size="32" class="text-slate-400"></i>
+    </button>
+  </section>
+
+  <section id="about" class="py-20 px-4">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-4xl font-bold mb-8 text-center bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">
+        About Me
+      </h2>
+      <div class="bg-slate-800/50 backdrop-blur-sm rounded-2xl p-8 border border-slate-700/50 shadow-xl">
+        <p class="text-lg text-slate-300 leading-relaxed mb-6">
+          I'm a PhD candidate in Statistics at UC Santa Barbara with a strong foundation in computer science and mathematics. 
+          My work focuses on the intersection of statistical theory, machine learning, and practical data engineering.
+        </p>
+        <p class="text-lg text-slate-300 leading-relaxed">
+          With experience spanning water quality research, cancer data analysis, power grid modeling, and sports analytics, 
+          I bring a versatile approach to solving complex data challenges. I'm passionate about building robust, scalable 
+          solutions that bridge theoretical statistics with real-world applications.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="py-20 px-4 bg-slate-800/30">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-4xl font-bold mb-12 text-center bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">
+        Professional Experience
+      </h2>
+      <div class="space-y-6">
+        
+        <div class="bg-slate-800/50 backdrop-blur-sm rounded-2xl p-8 border border-slate-700/50 hover:border-blue-500/50 transition-all hover:shadow-2xl hover:shadow-blue-500/10 transform hover:-translate-y-1">
+          <div class="flex items-start gap-4">
+            <div class="p-3 bg-blue-500/10 rounded-lg">
+              <i data-lucide="briefcase" class="text-blue-400" data-size="24"></i>
+            </div>
+            <div class="flex-1">
+              <div class="flex items-start justify-between flex-wrap gap-4 mb-4">
+                <div>
+                  <h3 class="text-2xl font-bold text-white mb-1">Drug Discovery Research Intern</h3>
+                  <p class="text-blue-400 text-lg mb-2">Denovo Sciences</p>
+                  <p class="text-slate-400 text-sm">June 2024 - August 2024</p>
+                </div>
+              </div>
+              <p class="text-slate-300 mb-4">Implemented cutting-edge machine learning research for computational drug discovery and chemical synthesis prediction.</p>
+              <ul class="space-y-2">
+                <li class="flex items-start gap-2 text-slate-400">
+                  <span class="text-blue-400 mt-1">•</span>
+                  <span>Implemented state-of-the-art research in drug discovery to predict chemical reaction yields</span>
+                </li>
+                <li class="flex items-start gap-2 text-slate-400">
+                  <span class="text-blue-400 mt-1">•</span>
+                  <span>Combined large language models (LLMs) with graph neural networks (GNNs) for hybrid molecular prediction approach</span>
+                </li>
+                <li class="flex items-start gap-2 text-slate-400">
+                  <span class="text-blue-400 mt-1">•</span>
+                  <span>Developed novel architecture integrating transformer-based models with molecular graph representations</span>
+                </li>
+                <li class="flex items-start gap-2 text-slate-400">
+                  <span class="text-blue-400 mt-1">•</span>
+                  <span>Applied deep learning to chemical reaction outcome prediction and synthesis planning</span>
+                </li>
+                <li class="flex items-start gap-2 text-slate-400">
+                  <span class="text-blue-400 mt-1">•</span>
+                  <span>Contributed to advancing AI-driven drug discovery methodologies</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-slate-800/50 backdrop-blur-sm rounded-2xl p-8 border border-slate-700/50 hover:border-blue-500/50 transition-all hover:shadow-2xl hover:shadow-blue-500/10 transform hover:-translate-y-1">
+          <div class="flex items-start gap-4">
+            <div class="p-3 bg-blue-500/10 rounded-lg">
+              <i data-lucide="briefcase" class="text-blue-400" data-size="24"></i>
+            </div>
+            <div class="flex-1">
+              <div class="flex items-start justify-between flex-wrap gap-4 mb-4">
+                <div>
+                  <h3 class="text-2xl font-bold text-white mb-1">Data Engineer</h3>
+                  <p class="text-blue-400 text-lg mb-2">Southern California Coastal Water Research Project</p>
+                  <p class="text-slate-400 text-sm">Oct 2021 - Oct 2022</p>
+                </div>
+              </div>
+              <p class="text-slate-300 mb-4">Data engineer in the water quality technical team working on automation of data processing, cleaning, and analyzing tasks.</p>
+              <ul class="space-y-2">
+                <li class="flex items-start gap-2 text-slate-400">
+                  <span class="text-blue-400 mt-1">•</span>
+                  <span>Implemented automated ETL pipeline for water flow data from remote servers</span>
+                </li>
+                <li class="flex items-start gap-2 text-slate-400">
+                  <span class="text-blue-400 mt-1">•</span>
+                  <span>Performed statistical analysis on water flow data using Python</span>
+                </li>
+                <li class="flex items-start gap-2 text-slate-400">
+                  <span class="text-blue-400 mt-1">•</span>
+                  <span>Designed and developed MySQL database schema for internal tasks</span>
+                </li>
+                <li class="flex items-start gap-2 text-slate-400">
+                  <span class="text-blue-400 mt-1">•</span>
+                  <span>Created Flask dynamic web UI for water flow visualization</span>
+                </li>
+                <li class="flex items-start gap-2 text-slate-400">
+                  <span class="text-blue-400 mt-1">•</span>
+                  <span>Deployed website to AWS server using Docker</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-slate-800/50 backdrop-blur-sm rounded-2xl p-8 border border-slate-700/50 hover:border-blue-500/50 transition-all hover:shadow-2xl hover:shadow-blue-500/10 transform hover:-translate-y-1">
+          <div class="flex items-start gap-4">
+            <div class="p-3 bg-blue-500/10 rounded-lg">
+              <i data-lucide="briefcase" class="text-blue-400" data-size="24"></i>
+            </div>
+            <div class="flex-1">
+              <div class="flex items-start justify-between flex-wrap gap-4 mb-4">
+                <div>
+                  <h3 class="text-2xl font-bold text-white mb-1">Data Science Intern - Cancer Research</h3>
+                  <p class="text-blue-400 text-lg mb-2">UC Irvine</p>
+                  <p class="text-slate-400 text-sm">June 2022 - August 2022</p>
+                </div>
+                <a href="https://github.com/MonteD50/PorfolioSite/blob/main/Team_2_JEMMA_Reserach_Poster.pdf"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="flex items-center gap-2 px-5 py-2.5 bg-blue-600 hover:bg-blue-700 rounded-lg transition-all transform hover:scale-105 text-sm">
+                  <i data-lucide="file-text" data-size="18"></i>
+                  View Poster
+                </a>
+              </div>
+              <p class="text-slate-300 mb-4">Exploring and modeling longitudinal data of patient symptom burden who suffer from Myeloproliferative neoplasms (MPN) cancer.</p>
+              <ul class="space-y-2">
+                <li class="flex items-start gap-2 text-slate-400">
+                  <span class="text-blue-400 mt-1">•</span>
+                  <span>Modeled patient symptom burden with assigned response to lifestyle changes</span>
+                </li>
+                <li class="flex items-start gap-2 text-slate-400">
+                  <span class="text-blue-400 mt-1">•</span>
+                  <span>Applied advanced statistical methods to longitudinal healthcare data</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="education" class="py-20 px-4">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-4xl font-bold mb-12 text-center bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">
+        Education
+      </h2>
+      <div class="space-y-6">
+        
+        <div class="bg-slate-800/50 backdrop-blur-sm rounded-2xl p-8 border border-slate-700/50 hover:border-purple-500/50 transition-all hover:shadow-2xl hover:shadow-purple-500/10">
+          <div class="flex items-start gap-4">
+            <div class="p-3 bg-purple-500/10 rounded-lg">
+              <i data-lucide="graduation-cap" class="text-purple-400" data-size="24"></i>
+            </div>
+            <div class="flex-1">
+              <h3 class="text-2xl font-bold text-white mb-1">PhD & M.A. in Statistics</h3>
+              <p class="text-purple-400 text-lg mb-2">UC Santa Barbara</p>
+              <div class="flex gap-4 text-sm text-slate-400 mb-4">
+                <span>Expected June 2028</span>
+                <span>•</span>
+                <span>GPA: 3.89</span>
+              </div>
+              <div>
+                <p class="text-slate-300 font-semibold mb-2">Selected Coursework:</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-2">
+                  <div class="text-slate-400 text-sm flex items-center gap-2">
+                    <span class="text-purple-400">→</span>
+                    Advanced Statistical Methods (A/A-/A-)
+                  </div>
+                  <div class="text-slate-400 text-sm flex items-center gap-2">
+                    <span class="text-purple-400">→</span>
+                    Bayesian Inference (A)
+                  </div>
+                  <div class="text-slate-400 text-sm flex items-center gap-2">
+                    <span class="text-purple-400">→</span>
+                    Statistical Machine Learning (A)
+                  </div>
+                  <div class="text-slate-400 text-sm flex items-center gap-2">
+                    <span class="text-purple-400">→</span>
+                    Statistical Theory (A+/A+/A+)
+                  </div>
+                  <div class="text-slate-400 text-sm flex items-center gap-2">
+                    <span class="text-purple-400">→</span>
+                    Probability Theory & Stochastic Processes (A/A/A)
+                  </div>
+                  <div class="text-slate-400 text-sm flex items-center gap-2">
+                    <span class="text-purple-400">→</span>
+                    Time Series Analysis (B)
+                  </div>
+                  <div class="text-slate-400 text-sm flex items-center gap-2">
+                    <span class="text-purple-400">→</span>
+                    Survival Analysis (A+)
+                  </div>
+                  <div class="text-slate-400 text-sm flex items-center gap-2">
+                    <span class="text-purple-400">→</span>
+                    Statistical Data Science (A)
+                  </div>
+                </div>
+              </div>
+              <div class="mt-4">
+                <p class="text-slate-300 font-semibold mb-2">Current Courses (Fall 2025):</p>
+                <div class="flex flex-wrap gap-2">
+                  <span class="px-3 py-1 bg-purple-500/20 text-purple-300 rounded-full text-sm">
+                    Causal Machine Learning
+                  </span>
+                  <span class="px-3 py-1 bg-purple-500/20 text-purple-300 rounded-full text-sm">
+                    Advanced Time Series
+                  </span>
+                  <span class="px-3 py-1 bg-purple-500/20 text-purple-300 rounded-full text-sm">
+                    Stochastic Calculus
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-slate-800/50 backdrop-blur-sm rounded-2xl p-8 border border-slate-700/50 hover:border-purple-500/50 transition-all hover:shadow-2xl hover:shadow-purple-500/10">
+          <div class="flex items-start gap-4">
+            <div class="p-3 bg-purple-500/10 rounded-lg">
+              <i data-lucide="graduation-cap" class="text-purple-400" data-size="24"></i>
+            </div>
+            <div class="flex-1">
+              <h3 class="text-2xl font-bold text-white mb-1">B.S. in Computer Science</h3>
+              <p class="text-purple-400 text-lg mb-2">California State University, Fullerton</p>
+              <div class="flex gap-4 text-sm text-slate-400 mb-4">
+                <span>June 2023</span>
+                <span>•</span>
+                <span>GPA: 3.84</span>
+              </div>
+              <div>
+                <p class="text-slate-300 font-semibold mb-2">Core Areas:</p>
+                <div class="flex flex-wrap gap-2">
+                  <span class="px-3 py-1 bg-slate-700/50 text-slate-300 rounded-full text-sm">
+                    Data Structures & Algorithms
+                  </span>
+                  <span class="px-3 py-1 bg-slate-700/50 text-slate-300 rounded-full text-sm">
+                    Database Management
+                  </span>
+                  <span class="px-3 py-1 bg-slate-700/50 text-slate-300 rounded-full text-sm">
+                    Software Engineering
+                  </span>
+                  <span class="px-3 py-1 bg-slate-700/50 text-slate-300 rounded-full text-sm">
+                    Artificial Intelligence
+                  </span>
+                  <span class="px-3 py-1 bg-slate-700/50 text-slate-300 rounded-full text-sm">
+                    Operating Systems
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-slate-800/50 backdrop-blur-sm rounded-2xl p-8 border border-slate-700/50 hover:border-purple-500/50 transition-all hover:shadow-2xl hover:shadow-purple-500/10">
+          <div class="flex items-start gap-4">
+            <div class="p-3 bg-purple-500/10 rounded-lg">
+              <i data-lucide="graduation-cap" class="text-purple-400" data-size="24"></i>
+            </div>
+            <div class="flex-1">
+              <h3 class="text-2xl font-bold text-white mb-1">B.A. in Mathematics (Statistics Concentration)</h3>
+              <p class="text-purple-400 text-lg mb-2">California State University, Fullerton</p>
+              <div class="flex gap-4 text-sm text-slate-400 mb-4">
+                <span>June 2023</span>
+                <span>•</span>
+                <span>GPA: 3.84</span>
+              </div>
+              <div>
+                <p class="text-slate-300 font-semibold mb-2">Core Areas:</p>
+                <div class="flex flex-wrap gap-2">
+                  <span class="px-3 py-1 bg-slate-700/50 text-slate-300 rounded-full text-sm">
+                    Linear Algebra
+                  </span>
+                  <span class="px-3 py-1 bg-slate-700/50 text-slate-300 rounded-full text-sm">
+                    Real Analysis
+                  </span>
+                  <span class="px-3 py-1 bg-slate-700/50 text-slate-300 rounded-full text-sm">
+                    Probability Theory
+                  </span>
+                  <span class="px-3 py-1 bg-slate-700/50 text-slate-300 rounded-full text-sm">
+                    Statistical Inference
+                  </span>
+                  <span class="px-3 py-1 bg-slate-700/50 text-slate-300 rounded-full text-sm">
+                    Mathematical Modeling
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="py-20 px-4 bg-slate-800/30">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-4xl font-bold mb-12 text-center bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">
+        Projects
+      </h2>
+      
+      <div class="mb-12">
+        <h3 class="text-2xl font-bold mb-6 text-blue-400 flex items-center gap-2">
+          Featured Projects
+        </h3>
+        <div class="space-y-8">
+          
+          <div class="bg-gradient-to-br from-purple-500/20 to-pink-500/20 border-purple-500/50 backdrop-blur-sm rounded-2xl p-8 border shadow-2xl shadow-purple-500/20">
+            <div class="flex items-start justify-between mb-4 flex-wrap gap-4">
+              <div class="flex items-start gap-4 flex-1">
+                <div class="p-3 bg-purple-500/20 rounded-lg">
+                  <i data-lucide="newspaper" class="text-purple-400" data-size="32"></i>
+                </div>
+                <div>
+                  <h4 class="text-3xl font-bold text-white mb-2">Automated Country News Reports</h4>
+                  <span class="inline-block px-3 py-1 bg-green-500/20 text-green-400 rounded-full text-sm">
+                    Active
+                  </span>
+                </div>
+              </div>
+              <a href="https://www.reddit.com/r/armenia/comments/13m6bl0/daily_news_report_5192023/"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 class="flex items-center gap-2 px-6 py-3 bg-purple-600 hover:bg-purple-700 rounded-lg transition-all transform hover:scale-105 whitespace-nowrap">
+                View Example <i data-lucide="external-link" data-size="18"></i>
+              </a>
+            </div>
+            
+            <div class="grid grid-cols-3 gap-4 mb-6">
+              <div class="bg-slate-800/50 rounded-lg p-4 text-center">
+                <div class="text-3xl font-bold text-purple-400 mb-1">6M+</div>
+                <div class="text-slate-400 text-sm">Total Views</div>
+              </div>
+              <div class="bg-slate-800/50 rounded-lg p-4 text-center">
+                <div class="text-3xl font-bold text-purple-400 mb-1">223</div>
+                <div class="text-slate-400 text-sm">Countries</div>
+              </div>
+              <div class="bg-slate-800/50 rounded-lg p-4 text-center">
+                <div class="text-3xl font-bold text-purple-400 mb-1">Daily</div>
+                <div class="text-slate-400 text-sm">Updates</div>
+              </div>
+            </div>
+            
+            <p class="text-slate-300 text-lg mb-6">Scalable NLP pipeline for automated news aggregation, ranking, and summarization across 223 countries with 6M+ total views.</p>
+            
+            <div class="mb-6">
+              <p class="text-slate-300 font-semibold mb-3">Key Features:</p>
+              <ul class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <li class="flex items-start gap-2 text-slate-300">
+                  <span class="text-purple-400">✓</span>
+                  <span>Professional web scraping from multiple news sources (Armenpress, ArmRadio, News.am)</span>
+                </li>
+                <li class="flex items-start gap-2 text-slate-300">
+                  <span class="text-purple-400">✓</span>
+                  <span>thenlper/gte-base text embeddings for semantic understanding and similarity</span>
+                </li>
+                <li class="flex items-start gap-2 text-slate-300">
+                  <span class="text-purple-400">✓</span>
+                  <span>Fine-tuned text model for intelligent news ranking and prioritization</span>
+                </li>
+                <li class="flex items-start gap-2 text-slate-300">
+                  <span class="text-purple-400">✓</span>
+                  <span>BART-based abstractive text summarization for concise article summaries</span>
+                </li>
+                <li class="flex items-start gap-2 text-slate-300">
+                  <span class="text-purple-400">✓</span>
+                  <span>Scalable architecture supporting automated reports for 223 countries</span>
+                </li>
+                <li class="flex items-start gap-2 text-slate-300">
+                  <span class="text-purple-400">✓</span>
+                  <span>Automated daily report generation with consistent formatting and citations</span>
+                </li>
+              </ul>
+            </div>
+            
+            <div>
+              <p class="text-slate-400 text-sm font-semibold mb-2">Technologies:</p>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300">Python</span>
+                <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300">Web Scraping</span>
+                <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300">thenlper/gte-base</span>
+                <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300">BART</span>
+                <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300">Fine-tuned Ranking</span>
+                <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300">Docker</span>
+                <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300">NLP</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-gradient-to-br from-blue-500/20 to-purple-500/20 border-blue-500/50 backdrop-blur-sm rounded-2xl p-8 border shadow-2xl shadow-blue-500/20">
+            <div class="flex items-start justify-between mb-4 flex-wrap gap-4">
+              <div class="flex items-start gap-4 flex-1">
+                <div class="p-3 bg-blue-500/20 rounded-lg">
+                  <i data-lucide="globe" class="text-blue-400" data-size="32"></i>
+                </div>
+                <div>
+                  <h4 class="text-3xl font-bold text-white mb-2">United Nations Voting Similarity Analysis</h4>
+                  <span class="inline-block px-3 py-1 bg-green-500/20 text-green-400 rounded-full text-sm">
+                    Live
+                  </span>
+                </div>
+              </div>
+              <a href="https://3t891z-monte.shinyapps.io/UNVoting/"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 class="flex items-center gap-2 px-6 py-3 bg-blue-600 hover:bg-blue-700 rounded-lg transition-all transform hover:scale-105 whitespace-nowrap">
+                View Live <i data-lucide="external-link" data-size="18"></i>
+              </a>
+            </div>
+            
+            <p class="text-slate-300 text-lg mb-6">Interactive Shiny web application analyzing UN voting patterns and country similarities using S-score metrics across years and topics.</p>
+            
+            <div class="mb-6">
+              <p class="text-slate-300 font-semibold mb-3">Key Features:</p>
+              <ul class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <li class="flex items-start gap-2 text-slate-300">
+                  <span class="text-blue-400">✓</span>
+                  <span>Dynamic country-to-country voting similarity visualization</span>
+                </li>
+                <li class="flex items-start gap-2 text-slate-300">
+                  <span class="text-blue-400">✓</span>
+                  <span>Time series analysis of voting patterns from historical UN data</span>
+                </li>
+                <li class="flex items-start gap-2 text-slate-300">
+                  <span class="text-blue-400">✓</span>
+                  <span>Interactive world map with similarity scores</span>
+                </li>
+                <li class="flex items-start gap-2 text-slate-300">
+                  <span class="text-blue-400">✓</span>
+                  <span>Hierarchical clustering of countries based on voting behavior</span>
+                </li>
+                <li class="flex items-start gap-2 text-slate-300">
+                  <span class="text-blue-400">✓</span>
+                  <span>Topic and resolution filtering capabilities</span>
+                </li>
+                <li class="flex items-start gap-2 text-slate-300">
+                  <span class="text-blue-400">✓</span>
+                  <span>Real-time computation of S-score metrics</span>
+                </li>
+              </ul>
+            </div>
+            
+            <div>
+              <p class="text-slate-400 text-sm font-semibold mb-2">Technologies:</p>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300">R</span>
+                <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300">Shiny</span>
+                <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300">Plotly</span>
+                <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300">Tidyverse</span>
+                <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300">Clustering</span>
+                <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300">Statistical Analysis</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="text-2xl font-bold mb-6 text-purple-400">Additional Projects</h3>
+        <div class="grid grid-cols-1 gap-6">
+          
+          <div class="w-full">
+            <div class="bg-gradient-to-br from-emerald-500/20 to-teal-500/20 border-emerald-500/50 shadow-emerald-500/20 backdrop-blur-sm rounded-2xl p-8 border shadow-2xl">
+              <div class="flex items-start gap-4 mb-4">
+                <div class="p-3 bg-emerald-500/20 rounded-lg">
+                  <i data-lucide="activity" class="text-emerald-400" data-size="32"></i>
+                </div>
+                <div class="flex-1">
+                  <div class="flex items-start justify-between flex-wrap gap-4">
+                    <div>
+                      <h4 class="text-2xl font-bold text-white mb-2">Ovarian Cancer Survival Analysis</h4>
+                      <p class="text-emerald-400 text-lg mb-2">RMST Research • CSUF</p>
+                      <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 rounded-full text-sm">
+                        Published
+                      </span>
+                    </div>
+                    <div class="flex gap-3 flex-wrap">
+                      <a href="https://github.com/MonteD50/Survival-Analysis-Cancer-Research/blob/main/Survival_poster_1.pdf"
+                         target="_blank"
+                         rel="noopener noreferrer"
+                         class="flex items-center gap-2 px-5 py-2.5 bg-emerald-600 hover:bg-emerald-700 rounded-lg transition-all transform hover:scale-105 text-sm">
+                        <i data-lucide="file-text" data-size="18"></i>
+                        View Poster
+                      </a>
+                      <a href="https://github.com/MonteD50/Survival-Analysis-Cancer-Research/"
+                         target="_blank"
+                         rel="noopener noreferrer"
+                         class="flex items-center gap-2 px-5 py-2.5 bg-slate-700 hover:bg-slate-600 rounded-lg transition-all transform hover:scale-105 text-sm">
+                        <i data-lucide="github" data-size="18"></i>
+                        GitHub
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <p class="text-slate-300 text-lg mb-6">Statistical analysis examining survival time differences between Asian American sub-populations and Non-Hispanic White females with ovarian cancer</p>
+              <div class="mb-6">
+                <p class="text-slate-300 font-semibold mb-3">Research Highlights:</p>
+                <ul class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                  <li class="flex items-start gap-2 text-slate-300">
+                    <span class="text-emerald-400 mt-1">✓</span>
+                    <span>Analyzed 40,616 observations from SEER database with 31 variables</span>
+                  </li>
+                  <li class="flex items-start gap-2 text-slate-300">
+                    <span class="text-emerald-400 mt-1">✓</span>
+                    <span>Compared 9 Asian sub-populations using Restricted Mean Survival Time (RMST)</span>
+                  </li>
+                  <li class="flex items-start gap-2 text-slate-300">
+                    <span class="text-emerald-400 mt-1">✓</span>
+                    <span>Addressed Cox Proportional Hazards model assumption violations</span>
+                  </li>
+                  <li class="flex items-start gap-2 text-slate-300">
+                    <span class="text-emerald-400 mt-1">✓</span>
+                    <span>Controlled for confounding variables (age, tumor site, marital status)</span>
+                  </li>
+                  <li class="flex items-start gap-2 text-slate-300">
+                    <span class="text-emerald-400 mt-1">✓</span>
+                    <span>Generated Kaplan-Meier survival curves and statistical significance testing</span>
+                  </li>
+                  <li class="flex items-start gap-2 text-slate-300">
+                    <span class="text-emerald-400 mt-1">✓</span>
+                    <span>Identified significant survival differences in Southeast Asian and Hawaiian/Pacific Islander populations</span>
+                  </li>
+                </ul>
+              </div>
+              <div class="mb-6">
+                <p class="text-slate-300 font-semibold mb-3">Key Achievements:</p>
+                <div class="flex flex-wrap gap-3">
+                  <span class="px-4 py-2 bg-emerald-500/20 text-emerald-300 rounded-lg text-sm">
+                    Presented research poster at CSUF
+                  </span>
+                  <span class="px-4 py-2 bg-emerald-500/20 text-emerald-300 rounded-lg text-sm">
+                    Collaborated with interdisciplinary research team
+                  </span>
+                  <span class="px-4 py-2 bg-emerald-500/20 text-emerald-300 rounded-lg text-sm">
+                    Applied advanced survival analysis techniques
+                  </span>
+                </div>
+              </div>
+              <div>
+                <p class="text-slate-400 text-sm font-semibold mb-2">Technologies & Methods:</p>
+                <div class="flex flex-wrap gap-2">
+                  <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300">R</span>
+                  <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300">Survival Analysis</span>
+                  <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300">RMST</span>
+                  <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300">Kaplan-Meier</span>
+                  <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300">Statistical Inference</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="w-full">
+            <div class="bg-gradient-to-br from-amber-500/20 to-orange-500/20 border-amber-500/50 shadow-amber-500/20 backdrop-blur-sm rounded-2xl p-8 border shadow-2xl">
+              <div class="flex items-start gap-4 mb-4">
+                <div class="p-3 bg-amber-500/20 rounded-lg">
+                  <i data-lucide="zap" class="text-amber-400" data-size="32"></i>
+                </div>
+                <div class="flex-1">
+                  <div class="flex items-start justify-between flex-wrap gap-4">
+                    <div>
+                      <h4 class="text-2xl font-bold text-white mb-2">Power Grid Reliability Analysis</h4>
+                      <p class="text-amber-400 text-lg mb-2">NSF Research Internship • RUSIS@OSU</p>
+                      <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 rounded-full text-sm">
+                        Published
+                      </span>
+                    </div>
+                    <div class="flex gap-3 flex-wrap">
+                      <a href="https://github.com/MonteD50/Power-Grid-Reliability-RUSIS/blob/main/RUSIS_Power_Grid_Reliability.pdf"
+                         target="_blank"
+                         rel="noopener noreferrer"
+                         class="flex items-center gap-2 px-5 py-2.5 bg-amber-600 hover:bg-amber-700 rounded-lg transition-all transform hover:scale-105 text-sm">
+                        <i data-lucide="file-text" data-size="18"></i>
+                        View Paper
+                      </a>
+                      <a href="https://github.com/MonteD50/Power-Grid-Reliability-RUSIS/tree/main"
+                         target="_blank"
+                         rel="noopener noreferrer"
+                         class="flex items-center gap-2 px-5 py-2.5 bg-slate-700 hover:bg-slate-600 rounded-lg transition-all transform hover:scale-105 text-sm">
+                        <i data-lucide="github" data-size="18"></i>
+                        GitHub
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <p class="text-slate-300 text-lg mb-6">Developed efficient algorithms to compute probability mass functions for power grid reliability modeling with component aging analysis</p>
+              <div class="mb-6">
+                <p class="text-slate-300 font-semibold mb-3">Key Achievements:</p>
+                <ul class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                  <li class="flex items-start gap-2 text-slate-300">
+                    <span class="text-amber-400 mt-1">✓</span>
+                    <span>Developed three computational methods: Recursive, Moment Generating Functions, and Probability Generating Functions</span>
+                  </li>
+                  <li class="flex items-start gap-2 text-slate-300">
+                    <span class="text-amber-400 mt-1">✓</span>
+                    <span>Final polynomial-based algorithm achieved 300+ forks computation in under 30 seconds</span>
+                  </li>
+                  <li class="flex items-start gap-2 text-slate-300">
+                    <span class="text-amber-400 mt-1">✓</span>
+                    <span>Implemented Weibull aging model for time-dependent component failure rates</span>
+                  </li>
+                  <li class="flex items-start gap-2 text-slate-300">
+                    <span class="text-amber-400 mt-1">✓</span>
+                    <span>Analyzed relationship between power grid topology (forks vs branches) and reliability</span>
+                  </li>
+                  <li class="flex items-start gap-2 text-slate-300">
+                    <span class="text-amber-400 mt-1">✓</span>
+                    <span>Reduced computational complexity from exponential to near-linear time</span>
+                  </li>
+                  <li class="flex items-start gap-2 text-slate-300">
+                    <span class="text-amber-400 mt-1">✓</span>
+                    <span>Published research paper with complete algorithm implementations in R</span>
+                  </li>
+                </ul>
+              </div>
+              <div class="mb-6">
+                <p class="text-slate-300 font-semibold mb-3">Key Achievements:</p>
+                <div class="flex flex-wrap gap-3">
+                  <span class="px-4 py-2 bg-amber-500/20 text-amber-300 rounded-lg text-sm">
+                    NSF Grant funded research (DMS-1731082)
+                  </span>
+                  <span class="px-4 py-2 bg-amber-500/20 text-amber-300 rounded-lg text-sm">
+                    Collaborative research with 3 universities
+                  </span>
+                  <span class="px-4 py-2 bg-amber-500/20 text-amber-300 rounded-lg text-sm">
+                    Achieved 50x+ speedup over baseline methods
+                  </span>
+                </div>
+              </div>
+              <div>
+                <p class="text-slate-400 text-sm font-semibold mb-2">Technologies & Methods:</p>
+                <div class="flex flex-wrap gap-2">
+                  <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300">R</span>
+                  <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300">Probability Theory</span>
+                  <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300">Algorithm Design</span>
+                  <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300">Weibull Modeling</span>
+                  <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300">Computational Statistics</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="w-full">
+            <div class="bg-gradient-to-br from-indigo-500/20 to-violet-500/20 border-indigo-500/50 shadow-indigo-500/20 backdrop-blur-sm rounded-2xl p-8 border shadow-2xl">
+              <div class="flex items-start gap-4 mb-4">
+                <div class="p-3 bg-indigo-500/20 rounded-lg">
+                  <i data-lucide="book-open" class="text-indigo-400" data-size="32"></i>
+                </div>
+                <div class="flex-1">
+                  <div class="flex items-start justify-between flex-wrap gap-4">
+                    <div>
+                      <h4 class="text-2xl font-bold text-white mb-2">ACMKC: Compact Associative Classification</h4>
+                      <p class="text-indigo-400 text-lg mb-2">Published in Mathematics Journal • MDPI</p>
+                      <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 rounded-full text-sm">
+                        Published
+                      </span>
+                    </div>
+                    <div class="flex gap-3 flex-wrap">
+                      <a href="https://www.researchgate.net/publication/391327356_ACMKC_A_Compact_Associative_Classification_Model_Using_K-Modes_Clustering_with_Rule_Representations_by_Coverage"
+                         target="_blank"
+                         rel="noopener noreferrer"
+                         class="flex items-center gap-2 px-5 py-2.5 bg-indigo-600 hover:bg-indigo-700 rounded-lg transition-all transform hover:scale-105 text-sm">
+                        <i data-lucide="file-text" data-size="18"></i>
+                        View Paper
+                      </a>
+                      <a href="https://doi.org/10.3390/math11183978"
+                         target="_blank"
+                         rel="noopener noreferrer"
+                         class="flex items-center gap-2 px-5 py-2.5 bg-slate-600 hover:bg-slate-500 rounded-lg transition-all transform hover:scale-105 text-sm">
+                        <i data-lucide="external-link" data-size="18"></i>
+                        DOI
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <p class="text-slate-300 text-lg mb-6">Novel machine learning approach combining K-Modes clustering with association rule mining to create compact, interpretable classifiers with 71% rule reduction</p>
+              <div class="mb-6">
+                <p class="text-slate-300 font-semibold mb-3">Research Contributions:</p>
+                <ul class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                  <li class="flex items-start gap-2 text-slate-300">
+                    <span class="text-indigo-400 mt-1">✓</span>
+                    <span>Achieved 71 rules on average (best among state-of-the-art rule-learning algorithms)</span>
+                  </li>
+                  <li class="flex items-start gap-2 text-slate-300">
+                    <span class="text-indigo-400 mt-1">✓</span>
+                    <span>Maintained 80.0% classification accuracy while drastically reducing rule space</span>
+                  </li>
+                  <li class="flex items-start gap-2 text-slate-300">
+                    <span class="text-indigo-400 mt-1">✓</span>
+                    <span>Developed novel distance metric for binary vector representation of association rules</span>
+                  </li>
+                  <li class="flex items-start gap-2 text-slate-300">
+                    <span class="text-indigo-400 mt-1">✓</span>
+                    <span>Implemented silhouette score optimization for automatic cluster determination</span>
+                  </li>
+                  <li class="flex items-start gap-2 text-slate-300">
+                    <span class="text-indigo-400 mt-1">✓</span>
+                    <span>Evaluated on 13 UCI and Kaggle datasets with 10-fold cross-validation</span>
+                  </li>
+                  <li class="flex items-start gap-2 text-slate-300">
+                    <span class="text-indigo-400 mt-1">✓</span>
+                    <span>Outperformed DTNB, DT, CMAR by 10x in rule reduction on large datasets</span>
+                  </li>
+                </ul>
+              </div>
+              <div class="mb-6">
+                <p class="text-slate-300 font-semibold mb-3">Key Achievements:</p>
+                <div class="flex flex-wrap gap-3">
+                  <span class="px-4 py-2 bg-indigo-500/20 text-indigo-300 rounded-lg text-sm">
+                    Published in peer-reviewed Mathematics journal
+                  </span>
+                  <span class="px-4 py-2 bg-indigo-500/20 text-indigo-300 rounded-lg text-sm">
+                    Co-authored with international research team
+                  </span>
+                  <span class="px-4 py-2 bg-indigo-500/20 text-indigo-300 rounded-lg text-sm">
+                    Addresses rule explosion problem in data mining
+                  </span>
+                </div>
+              </div>
+              <div>
+                <p class="text-slate-400 text-sm font-semibold mb-2">Technologies & Methods:</p>
+                <div class="flex flex-wrap gap-2">
+                  <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300">Python</span>
+                  <span class="px-3 py-1 bg-slate-700/5Signature:
+                  <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300">K-Modes Clustering</span>
+                  <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300">FP-Growth</span>
+                  <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300">Classification</span>
+                  <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300">Data Mining</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="w-full">
+            <div class="bg-gradient-to-br from-cyan-500/20 to-blue-500/20 border-cyan-500/50 shadow-cyan-500/20 backdrop-blur-sm rounded-2xl p-8 border shadow-2xl">
+              <div class="flex items-start gap-4 mb-4">
+                <div class="p-3 bg-cyan-500/20 rounded-lg">
+                  <i data-lucide="smartphone" class="text-cyan-400" data-size="32"></i>
+                </div>
+                <div class="flex-1">
+                  <div class="flex items-start justify-between flex-wrap gap-4">
+                    <div>
+                      <h4 class="text-2xl font-bold text-white mb-2">Guess the Languages</h4>
+                      <p class="text-cyan-400 text-lg mb-2">2,700+ organic installs • iOS App</p>
+                      <span class="inline-block px-3 py-1 bg-green-500/20 text-green-400 rounded-full text-sm">
+                        Live
+                      </span>
+                    </div>
+                    <div class="flex gap-3 flex-wrap">
+                      <a href="https://apps.apple.com/us/app/guess-the-languages/id6738758256"
+                         target="_blank"
+                         rel="noopener noreferrer"
+                         class="flex items-center gap-2 px-5 py-2.5 bg-cyan-600 hover:bg-cyan-700 rounded-lg transition-all transform hover:scale-105 text-sm">
+                        <i data-lucide="external-link" data-size="18"></i>
+                        App Store
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <p class="text-slate-300 text-lg mb-6">Audio-based language identification game using native speaker recordings to challenge players to recognize languages from around the world</p>
+              <div class="mb-6">
+                <p class="text-slate-300 font-semibold mb-3">Key Features:</p>
+                <ul class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                  <li class="flex items-start gap-2 text-slate-300">
+                    <span class="text-cyan-400 mt-1">✓</span>
+                    <span>Hundreds of authentic audio clips from native speakers worldwide</span>
+                  </li>
+                  <li class="flex items-start gap-2 text-slate-300">
+                    <span class="text-cyan-400 mt-1">✓</span>
+                    <span>Three difficulty modes: Easy (multiple choice), Medium (more options), Hard (spell the language)</span>
+                  </li>
+                  <li class="flex items-start gap-2 text-slate-300">
+                    <span class="text-cyan-400 mt-1">✓</span>
+                    <span>Continental progression system with star-based achievements</span>
+                  </li>
+                  <li class="flex items-start gap-2 text-slate-300">
+                    <span class="text-cyan-400 mt-1">✓</span>
+                    <span>Covers languages from Europe, Asia, Africa, and beyond</span>
+                  </li>
+                  <li class="flex items-start gap-2 text-slate-300">
+                    <span class="text-cyan-400 mt-1">✓</span>
+                    <span>Educational gameplay that trains linguistic pattern recognition</span>
+                  </li>
+                  <li class="flex items-start gap-2 text-slate-300">
+                    <span class="text-cyan-400 mt-1">✓</span>
+                    <span>Progress tracking and level completion system</span>
+                  </li>
+                </ul>
+              </div>
+              <div class="mb-6">
+                <p class="text-slate-300 font-semibold mb-3">Key Achievements:</p>
+                <div class="flex flex-wrap gap-3">
+                  <span class="px-4 py-2 bg-cyan-500/20 text-cyan-300 rounded-lg text-sm">
+                    2,700+ organic downloads
+                  </span>
+                  <span class="px-4 py-2 bg-cyan-500/20 text-cyan-300 rounded-lg text-sm">
+                    Featured on iOS App Store
+                  </span>
+                  <span class="px-4 py-2 bg-cyan-500/20 text-cyan-300 rounded-lg text-sm">
+                    Educational & entertainment value
+                  </span>
+                </div>
+              </div>
+              <div>
+                <p class="text-slate-400 text-sm font-semibold mb-2">Technologies & Methods:</p>
+                <div class="flex flex-wrap gap-2">
+                  <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300">Swift</span>
+                  <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300">iOS Development</span>
+                  <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300">Audio Processing</span>
+                  <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300">UIKit</span>
+                  <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300">Core Audio</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="w-full">
+            <div class="bg-gradient-to-br from-rose-500/20 to-pink-500/20 border-rose-500/50 shadow-rose-500/20 backdrop-blur-sm rounded-2xl p-8 border shadow-2xl">
+              <div class="flex items-start gap-4 mb-4">
+                <div class="p-3 bg-rose-500/20 rounded-lg">
+                  <i data-lucide="smartphone" class="text-rose-400" data-size="32"></i>
+                </div>
+                <div class="flex-1">
+                  <div class="flex items-start justify-between flex-wrap gap-4">
+                    <div>
+                      <h4 class="text-2xl font-bold text-white mb-2">Fight Reflex: Boxing Defense</h4>
+                      <p class="text-rose-400 text-lg mb-2">2,300+ organic installs • iOS App</p>
+                      <span class="inline-block px-3 py-1 bg-green-500/20 text-green-400 rounded-full text-sm">
+                        Live
+                      </span>
+                    </div>
+                    <div class="flex gap-3 flex-wrap">
+                      <a href="https://apps.apple.com/us/app/fight-reflex-boxing-defense/id6746736757"
+                         target="_blank"
+                         rel="noopener noreferrer"
+                         class="flex items-center gap-2 px-5 py-2.5 bg-rose-600 hover:bg-rose-700 rounded-lg transition-all transform hover:scale-105 text-sm">
+                        <i data-lucide="external-link" data-size="18"></i>
+                        App Store
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <p class="text-slate-300 text-lg mb-6">AI-powered boxing training app using computer vision and pose estimation to provide real-time feedback on defensive techniques</p>
+              <div class="mb-6">
+                <p class="text-slate-300 font-semibold mb-3">Key Features:</p>
+                <ul class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                  <li class="flex items-start gap-2 text-slate-300">
+                    <span class="text-rose-400 mt-1">✓</span>
+                    <span>Advanced AI-driven animated opponents with randomized punch combinations</span>
+                  </li>
+                  <li class="flex items-start gap-2 text-slate-300">
+                    <span class="text-rose-400 mt-1">✓</span>
+                    <span>Real-time pose detection for blocks, slips, and ducks using device camera</span>
+                  </li>
+                  <li class="flex items-start gap-2 text-slate-300">
+                    <span class="text-rose-400 mt-1">✓</span>
+                    <span>Instant visual and audio feedback on defensive technique timing</span>
+                  </li>
+                  <li class="flex items-start gap-2 text-slate-300">
+                    <span class="text-rose-400 mt-1">✓</span>
+                    <span>Customizable difficulty levels with unpredictable jab, cross, hook, and uppercut patterns</span>
+                  </li>
+                  <li class="flex items-start gap-2 text-slate-300">
+                    <span class="text-rose-400 mt-1">✓</span>
+                    <span>Detailed performance analytics and progress tracking</span>
+                  </li>
+                  <li class="flex items-start gap-2 text-slate-300">
+                    <span class="text-rose-400 mt-1">✓</span>
+                    <span>No partner required - transforms any space into a training environment</span>
+                  </li>
+                </ul>
+              </div>
+              <div class="mb-6">
+                <p class="text-slate-300 font-semibold mb-3">Key Achievements:</p>
+                <div class="flex flex-wrap gap-3">
+                  <span class="px-4 py-2 bg-rose-500/20 text-rose-300 rounded-lg text-sm">
+                    2,300+ organic downloads
+                  </span>
+                  <span class="px-4 py-2 bg-rose-500/20 text-rose-300 rounded-lg text-sm">
+                    Advanced computer vision algorithms
+                  </span>
+                  <span class="px-4 py-2 bg-rose-500/20 text-rose-300 rounded-lg text-sm">
+                    Interactive fitness & training solution
+                  </span>
+                </div>
+              </div>
+              <div>
+                <p class="text-slate-400 text-sm font-semibold mb-2">Technologies & Methods:</p>
+                <div class="flex flex-wrap gap-2">
+                  <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300">Swift</span>
+                  <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300">Core ML</span>
+                  <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300">Vision Framework</span>
+                  <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300">Pose Estimation</span>
+                  <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300">Computer Vision</span>
+                  <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300">AVFoundation</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="py-20 px-4">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-4xl font-bold mb-12 text-center bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">
+        Technical Skills
+      </h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <div class="bg-slate-800/50 backdrop-blur-sm rounded-xl p-6 border border-slate-700/50 hover:border-blue-500/50 transition-all hover:shadow-xl hover:shadow-blue-500/10">
+          <div class="flex items-center gap-3 mb-4">
+            <i data-lucide="brain" class="text-blue-400" data-size="24"></i>
+            <h3 class="text-xl font-bold text-white">Data Science & ML</h3>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300 hover:bg-slate-600/50 transition-colors">Python</span>
+            <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300 hover:bg-slate-600/50 transition-colors">R</span>
+            <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300 hover:bg-slate-600/50 transition-colors">TensorFlow</span>
+            <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300 hover:bg-slate-600/50 transition-colors">PyTorch</span>
+            <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300 hover:bg-slate-600/50 transition-colors">Statistical Modeling</span>
+            <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300 hover:bg-slate-600/50 transition-colors">Machine Learning</span>
+          </div>
+        </div>
+
+        <div class="bg-slate-800/50 backdrop-blur-sm rounded-xl p-6 border border-slate-700/50 hover:border-blue-500/50 transition-all hover:shadow-xl hover:shadow-blue-500/10">
+          <div class="flex items-center gap-3 mb-4">
+            <i data-lucide="database" class="text-purple-400" data-size="24"></i>
+            <h3 class="text-xl font-bold text-white">Data Engineering</h3>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300 hover:bg-slate-600/50 transition-colors">SQL</span>
+            <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300 hover:bg-slate-600/50 transition-colors">MySQL</span>
+            <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300 hover:bg-slate-600/50 transition-colors">ETL Pipelines</span>
+            <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300 hover:bg-slate-600/50 transition-colors">Docker</span>
+          </div>
+        </div>
+        
+        <div class="bg-slate-800/50 backdrop-blur-sm rounded-xl p-6 border border-slate-700/50 hover:border-blue-500/50 transition-all hover:shadow-xl hover:shadow-blue-500/10">
+          <div class="flex items-center gap-3 mb-4">
+            <i data-lucide="globe" class="text-green-400" data-size="24"></i>
+            <h3 class="text-xl font-bold text-white">Web Development</h3>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300 hover:bg-slate-600/50 transition-colors">HTML/CSS</span>
+            <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300 hover:bg-slate-600/50 transition-colors">JavaScript</span>
+            <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300 hover:bg-slate-600/50 transition-colors">PHP</span>
+            <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300 hover:bg-slate-600/50 transition-colors">Flask</span>
+            <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300 hover:bg-slate-600/50 transition-colors">Shiny</span>
+          </div>
+        </div>
+        
+        <div class="bg-slate-800/50 backdrop-blur-sm rounded-xl p-6 border border-slate-700/50 hover:border-blue-500/50 transition-all hover:shadow-xl hover:shadow-blue-500/10">
+          <div class="flex items-center gap-3 mb-4">
+            <i data-lucide="code" class="text-pink-400" data-size="24"></i>
+            <h3 class="text-xl font-bold text-white">Programming</h3>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300 hover:bg-slate-600/50 transition-colors">C++</span>
+            <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300 hover:bg-slate-600/50 transition-colors">Java</span>
+            <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300 hover:bg-slate-600/50 transition-colors">Swift</span>
+          </div>
+        </div>
+        
+        <div class="bg-slate-800/50 backdrop-blur-sm rounded-xl p-6 border border-slate-700/50 hover:border-blue-500/50 transition-all hover:shadow-xl hover:shadow-blue-500/10">
+          <div class="flex items-center gap-3 mb-4">
+            <i data-lucide="cpu" class="text-yellow-400" data-size="24"></i>
+            <h3 class="text-xl font-bold text-white">Tools & Other</h3>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300 hover:bg-slate-600/50 transition-colors">Git</span>
+            <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300 hover:bg-slate-600/50 transition-colors">AWS</span>
+            <span class="px-3 py-1 bg-slate-700/50 rounded-full text-sm text-slate-300 hover:bg-slate-600/50 transition-colors">Data Visualization</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-12 px-4 border-t border-slate-700/50 bg-slate-900/50">
+    <div class="max-w-6xl mx-auto text-center">
+      <div class="flex justify-center gap-6 mb-6">
+        <a href="mailto:montedavityan@ucsb.edu" 
+           class="text-slate-400 hover:text-blue-400 transition-colors">
+          <i data-lucide="mail" data-size="24"></i>
+        </a>
+        <a href="https://linkedin.com/in/monte-davityan"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="text-slate-400 hover:text-blue-400 transition-colors">
+          <i data-lucide="linkedin" data-size="24"></i>
+        </a>
+      </div>
+      <p class="text-slate-500">
+        © 2025 Monte Davityan. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
