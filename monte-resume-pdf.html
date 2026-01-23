@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monte Davityan - Resume</title>
+    <style>
+        @page {
+            size: letter;
+            margin: 0.5in;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            line-height: 1.4;
+            color: #1a1a1a;
+            background: white;
+            font-size: 10.5pt;
+            max-width: 8.5in;
+            margin: 0 auto;
+            padding: 0.5in;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #2563eb;
+        }
+        
+        h1 {
+            font-size: 28pt;
+            font-weight: 700;
+            color: #1e40af;
+            margin-bottom: 8px;
+            letter-spacing: 0.5px;
+        }
+        
+        .subtitle {
+            font-size: 11pt;
+            color: #475569;
+            margin-bottom: 8px;
+            font-style: italic;
+        }
+        
+        .contact {
+            font-size: 9.5pt;
+            color: #64748b;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .contact a {
+            color: #2563eb;
+            text-decoration: none;
+        }
+        
+        h2 {
+            font-size: 13pt;
+            font-weight: 700;
+            color: #1e40af;
+            margin-top: 18px;
+            margin-bottom: 10px;
+            padding-bottom: 4px;
+            border-bottom: 1.5px solid #93c5fd;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .section {
+            margin-bottom: 15px;
+        }
+        
+        .entry {
+            margin-bottom: 12px;
+        }
+        
+        .entry-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 3px;
+        }
+        
+        .entry-title {
+            font-weight: 700;
+            font-size: 11pt;
+            color: #1e293b;
+        }
+        
+        .entry-meta {
+            font-size: 9.5pt;
+            color: #64748b;
+            font-style: italic;
+        }
+        
+        .entry-subtitle {
+            font-size: 10pt;
+            color: #475569;
+            margin-bottom: 4px;
+        }
+        
+        .entry-description {
+            font-size: 10pt;
+            color: #334155;
+            margin-bottom: 4px;
+        }
+        
+        ul {
+            margin-left: 18px;
+            margin-top: 4px;
+        }
+        
+        li {
+            margin-bottom: 3px;
+            font-size: 10pt;
+            color: #334155;
+        }
+        
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 8px;
+            margin-top: 8px;
+        }
+        
+        .skill-category {
+            margin-bottom: 6px;
+        }
+        
+        .skill-category strong {
+            color: #1e40af;
+            font-size: 10pt;
+        }
+        
+        .skill-list {
+            color: #475569;
+            font-size: 9.5pt;
+            line-height: 1.5;
+        }
+        
+        .metrics {
+            display: flex;
+            gap: 25px;
+            margin-top: 8px;
+            flex-wrap: wrap;
+        }
+        
+        .metric {
+            font-size: 9.5pt;
+        }
+        
+        .metric-value {
+            font-weight: 700;
+            color: #2563eb;
+            font-size: 11pt;
+        }
+        
+        .metric-label {
+            color: #64748b;
+            font-size: 9pt;
+        }
+        
+        .publication {
+            margin-bottom: 10px;
+            font-size: 10pt;
+        }
+        
+        .pub-title {
+            font-weight: 700;
+            color: #1e293b;
+        }
+        
+        .pub-authors {
+            color: #475569;
+            font-style: italic;
+            margin-top: 2px;
+        }
+        
+        .pub-venue {
+            color: #64748b;
+            margin-top: 2px;
+        }
+        
+        .highlight-box {
+            background: #eff6ff;
+            border-left: 3px solid #2563eb;
+            padding: 10px 12px;
+            margin: 12px 0;
+            font-size: 10pt;
+        }
+        
+        .project-tags {
+            display: flex;
+            gap: 6px;
+            flex-wrap: wrap;
+            margin-top: 4px;
+        }
+        
+        .tag {
+            background: #dbeafe;
+            color: #1e40af;
+            padding: 2px 8px;
+            border-radius: 10px;
+            font-size: 8.5pt;
+            font-weight: 600;
+        }
+        
+        @media print {
+            body {
+                print-color-adjust: exact;
+                -webkit-print-color-adjust: exact;
+            }
+        }
+        
+        .two-column {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>MONTE DAVITYAN</h1>
+        <div class="subtitle">Data Scientist </div>
+        <div class="contact">
+            <span>📧 montedavityan@ucsb.edu</span>
+            <!--<span>🔗 <a href="https://linkedin.com/in/monte-davityan" target="_blank">linkedin.com/in/monte-davityan</a></span>-->
+            <span>💼 <a href="https://monted50.github.io/PorfolioSite/" target="_blank">Monte's Portfolio</a></span>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Education</h2>
+        
+        <div class="entry">
+            <div class="entry-header">
+                <div class="entry-title">M.A. in Statistics</div>
+                <div class="entry-meta">2025</div>
+            </div>
+            <div class="entry-subtitle">University of California, Santa Barbara </div>
+        </div>
+        
+        <div class="entry">
+            <div class="entry-header">
+                <div class="entry-title">B.S. Computer Science & B.A. Mathematics (Statistics)</div>
+                <div class="entry-meta">June 2023</div>
+            </div>
+            <div class="entry-subtitle">California State University, Fullerton</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Professional Experience</h2>
+        
+        <div class="entry">
+            <div class="entry-header">
+                <div class="entry-title">Drug Discovery Research Intern</div>
+                <div class="entry-meta">June 2024 - Aug 2024</div>
+            </div>
+            <div class="entry-subtitle">Denovo Sciences</div>
+            <ul>
+                <li>Implemented cutting-edge research combining large language models (LLMs) with graph neural networks (GNNs) to predict chemical reaction yields</li>
+                <li>Developed hybrid architecture integrating transformer-based models with molecular graph representations</li>
+                <li>Applied deep learning to chemical reaction outcome prediction and AI-driven drug discovery</li>
+            </ul>
+        </div>
+        
+        <div class="entry">
+            <div class="entry-header">
+                <div class="entry-title">Data Engineer</div>
+                <div class="entry-meta">Oct 2021 - Oct 2022</div>
+            </div>
+            <div class="entry-subtitle">Southern California Coastal Water Research Project</div>
+            <ul>
+                <li>Designed and implemented automated ETL pipeline for water quality data processing from remote servers</li>
+                <li>Built full-stack Flask web application with dynamic data visualization, deployed to AWS using Docker</li>
+                <li>Developed MySQL database schema and performed statistical analysis using Python</li>
+            </ul>
+        </div>
+        
+        <div class="entry">
+            <div class="entry-header">
+                <div class="entry-title">Data Science Intern - Cancer Research</div>
+                <div class="entry-meta">June 2022 - Aug 2022</div>
+            </div>
+            <div class="entry-subtitle">UC Irvine</div>
+            <ul>
+                <li>Modeled longitudinal patient symptom data for Myeloproliferative neoplasms (MPN) cancer patients</li>
+                <li>Conducted rigorous statistical analysis on 1000+ patient data sets to assess the efficacy of different treatment approaches, informing clinical decision-making and improving patient care</li>
+            </ul>
+        </div>
+    </div>
+    <div class="section">
+        <h2>Featured Projects</h2>
+        
+        <div class="entry">
+            <div class="entry-header">
+                <div class="entry-title">Automated Country News Reports</div>
+                <div class="entry-meta">6M+ Views</div>
+            </div>
+            <div class="entry-description">
+                Scalable NLP pipeline generating automated daily news summaries for 223 countries using text embeddings, 
+                fine-tuned ranking models, and BART summarization
+            </div>
+        </div>
+    </div>
+</body>
+</html>
